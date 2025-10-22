@@ -1,0 +1,1065 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap');
+
+
+
+*{
+    padding: 0;
+    margin:0 ;
+
+}
+body{
+    max-width: 1500px;
+    height: auto;
+    overflow-x: hidden;
+    margin: 0 auto;
+}
+
+/* === top === */
+
+.top{
+    background-color: #934A22;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    height: 35px;
+    gap: 10px;
+    color: rgb(255, 255, 255);
+    font-family: Arial, Helvetica, sans-serif;
+}
+.top p{
+    font-size: 18px;
+}
+.top a{
+    font-size:18px ;
+    color: white;
+}
+                        /* }      ======    END ====== */
+
+                        /* ======== ==  Nav bar  ==========   */
+/* Navbar container */
+
+.nav-bar{
+    align-items: center;
+}
+
+
+
+.nav {
+    display: flex;
+    justify-content: space-between; /* Logo - Links - Icons+Button */
+    align-items: center; /* sab vertical center ho jaye */
+    padding: 13px 20px;
+    background: #fff;
+  font-family: "Merriweather", serif;
+}
+
+/* Logo */
+.logo img {
+    /* object-fit: contain;
+    display: block; */
+}
+
+/* Links */
+.links ul {
+    display: flex;
+    gap: 60px;
+    align-items: center;
+    margin: 0;   /* default margin remove */
+    padding: 0;  /* default padding remove */
+}
+
+.links ul li {
+    list-style: none;
+    font-size: 16px;
+    color: #1C1C1C;
+    cursor: pointer;
+    display: flex;
+    align-items: center; /* text bhi center */
+}
+
+/* Icons + Button wrapper */
+.icon-btn {
+    margin-top: -40px;
+    display: flex;
+    align-items: center; 
+    
+}
+
+/* Icons */
+.icons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.icons i {
+    font-size: 26px;
+    color: #934A22;
+    
+}
+
+/* Button */
+.buttons {
+    display: flex;
+    align-items: center;
+}
+
+.buttons .btn {
+    padding: 12px 25px;
+    font-size: 16px;
+    background-color: #2C704B;
+    color: white;
+    border: none;
+    border-radius: 5px;
+   
+}
+
+                      /*====================== END ============= */
+                      /*====================== END ============= */
+
+
+                      /*================== Header section ========= */
+                      /*================== Header section ========= */
+
+.header-section{
+     background: url('/images/man-working-in-workshop-joinery-work-on-the-produ-2024-12-05-11-01-51-utc\ 1.png') no-repeat center center/cover;
+    max-width: 1500px;
+    height: 710px;
+    }
+
+
+
+    .header h3{
+         font-family: "Merriweather", serif;
+        font-size: 66px;
+        color: white;
+        width: 50%;
+        padding:  142px 60px 0px;
+        font-weight: 400;
+        line-height: 1.2;
+
+    }
+    .header p{
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        font-size: 18px;
+        font-weight: 400;
+        color: white;
+        padding: 0px 60px;
+        letter-spacing: 1px;
+        margin-top: 20px;
+    }
+
+    .btn1{
+        padding: 12px 25px;
+        font-size: 16px;
+        color: #2C704B;
+        margin-left: 60px;
+        margin-top: 30px;
+        border-radius: 5px;
+        border: none;
+    }
+
+    .header-btn a{
+         font-size:18px ;
+    color: white;
+    text-decoration: none;
+    border-bottom: 2px solid white;
+    margin-left: 20px;
+    }
+
+    /* END ===== */
+
+
+    /* BOXS==== */
+ 
+
+.boxs{
+    margin-top: 134px;
+    position: relative;
+    padding-left: 60px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+            /* box1 ====*/
+.box1{
+    padding: 10px 20px;
+    border-radius: 5px;
+background-color: #934A22;
+}
+.box1 h4{
+    text-align: left;
+    font-size: 60px;
+    color:#F0EDD8;
+    font-weight: 400;
+
+}
+.box1 p{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 18px;
+    color: white;
+}
+ 
+ /* box2=== */
+
+
+ .box2{
+    border-radius: 5px;
+        text-align: center;
+background-color: #934A22;
+
+ }
+ .box2 h4{
+       font-size: 60px;
+    color:#F0EDD8;
+    font-weight: 400;
+ }
+ .box2 p{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 18px;
+    color: white
+ }  
+
+
+ /* box 3==== */
+
+
+ .box3{
+    border-radius: 5px;
+            text-align: center;
+background-color: #934A22;
+width: 204px;
+height: 124px;
+ }
+ .box3 h4{
+          font-size: 60px;
+    color:#F0EDD8;
+    font-weight: 400;
+ }
+  .box3 p{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+     font-size: 18px;
+    color: white
+  }         
+           /*=============== END ======== */
+             /*========== hero section ============ */
+
+
+
+ .hero-headings{
+    padding-left: 60px;
+    padding-right: 60px;
+    margin-top: 110px;
+    display: flex;
+    justify-content: space-between;
+ }            
+
+ .hero-headings h4{
+    font-size: 45px;
+    font-weight: 400;
+
+ }
+ .hero-headings h4 span{
+    color: #2C704B;
+ }
+.btn2{
+     padding: 12px 25px;
+        font-size: 16px;
+        background-color: #2C704B;
+        color:white;
+        border-radius: 5px;
+        border: none;
+}    
+
+
+/*======= imgs======== */
+
+
+.hero-images{
+    gap: 20px;
+    padding: 40px 60px 0px 60px;
+    display: flex;
+}
+
+/* img1== */
+.img1{
+    position: relative;
+    background-image: url('/images/Mask group.png');
+    border-radius: 7px;
+    background-repeat: no-repeat;    
+    background-size: 150% auto;      
+    width: 600px;                     
+    height: 415px;
+    align-content: end;
+}
+.img1 h5{
+    font-size: 35px;
+    color: white;
+    font-weight: 400;
+    position: absolute;
+    bottom: 30px;
+    left: 30px;
+    width: 60%;
+}
+
+/* img2 ===== */
+.img2{
+    align-content: end;
+    position: relative;
+    background-image: url('/images/Mask group (1).png');
+    border-radius: 7px;
+    background-repeat: no-repeat;
+    background-size: 150% auto;       
+    width: 600px;
+    height: 415px;
+}
+.img2 h5{
+    margin: 30px 30px 0px;
+    width: 60%;
+    font-size: 35px;
+    color: white;
+    font-weight: 400;
+}
+.img2 p{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin: 30px;
+    margin-top: 15px;
+    line-height: 20px;
+    font-size: 16px;
+    color: rgb(255, 255, 255);
+}
+.btn3{
+    padding: 12px 25px;
+    font-size: 16px;
+    font-family: "Merriweather", serif;
+    color: #2C704B;
+    margin-left: 30px;
+    margin-bottom: 30px;
+    border-radius: 5px;
+    border: none;
+}
+
+/* img3 ===== */
+.img3{
+    background-image: url('/images/Mask group (2).png');
+    border-radius: 7px;
+    background-repeat: no-repeat;
+    background-size: 150% auto;      
+    width: 600px;
+    height: 415px;
+    align-content: end;
+}
+.img3 h5{
+    font-size: 35px;
+    font-weight: 400;
+    color: white;
+    margin: 30px;
+}
+
+       /* End -== */
+
+
+       .icons{
+        gap: 8px;
+        display: flex;
+        padding: 40px 60px 0px 60px;
+       }
+
+       .left{
+        border-radius: 50px;
+        padding: 10px;
+        border: 2px solid #575757;
+       }
+       .right{
+         border-radius: 50px;
+        padding: 10px;
+        border: 2px solid #1C1C1C;
+       }      
+
+
+                  /*======================= END ================ */
+
+
+
+
+      .container{
+        padding: 80px 0px 80px 60px;
+        margin-top: 100px;
+        display: flex;
+        align-items: flex-start;
+        gap: 110px;
+        background-color: #FBFAF3;
+      }            
+
+      .container-headings h5{
+        font-size: 54px;
+          font-family: "Merriweather", serif;
+          font-weight: 400;
+      }
+      .container-headings h5 span{
+        color: #2C704B;
+      }
+      .container-headings p{
+        font-size: 18px;
+        margin-top: 20px;
+        width: 90%;
+        line-height: 1.5;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+      }
+      .container-headings h6{
+        font-family: "Merriweather", serif;
+        font-size: 26px;
+        margin-top: 50px;
+
+      }
+
+      .para{
+        padding-left: 20px;
+        border-left: 2px solid #934A22;
+      }
+
+      .list{
+        margin-top: 35px;
+      }
+      
+
+      .list ul li{
+        font-family: "Merriweather", serif;
+        font-weight: 400;
+        font-size: 25px;
+        margin-left: 20px;
+        margin-top: 20px;
+        list-style: none;
+      }
+      .buttons{
+        margin-top: 50px;
+      }
+
+      .buttons a{
+        text-decoration: none;
+        color: #2C704B;
+        font-size: 16px;
+        margin-left: 20px;
+        border-bottom: 2px solid #2C704B;
+      }  
+    .buttons .btn8{
+         padding: 12px 25px;
+    font-size: 16px;
+    background-color: #2C704B;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    }
+
+
+
+
+                     /*======== END ========= */
+
+
+
+
+.main-step{
+    padding: 40px 60px 110px 60px;
+    display: flex;
+    gap: 20px;
+}
+
+
+
+.step1{
+    padding: 30px;
+    width: 482px;
+    height: 250px;
+    background-color: #FBFAF3;
+
+}
+.step1 h5{
+    width: 90%;
+    font-size: 35px;
+    font-weight: 400;
+font-family: "Merriweather", serif;
+}
+.step1 h5 span{
+    color: #2C704B;
+}
+
+.step1 p{
+    font-size: 18px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    line-height: 1.5;
+    margin-top: 25px;
+}     
+
+
+        /*=================== END ================= */
+        /*=================== END ================= */
+
+
+
+
+
+        .reviews{
+            background: url('/images/background.png') no-repeat center center/cover;
+             max-width: 1500px;
+    height: 810px;
+        }
+
+        .review-heading{
+            padding: 90px 172px 90px 172px;
+        }
+        .review-heading h1{
+            color: white;
+            font-size: 60px;
+            font-weight: 400;
+            line-height: 1.5;
+            font-family: "Merriweather", serif;
+        }
+        .review-heading p{
+            font-size: 16px;
+            color: white;
+            margin-top: 15px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+
+       .arrow{
+        margin-top: 30px;
+        display: flex;
+        gap: 8px;
+       }
+       .arrow1{
+        padding: 10px;
+        border-radius: 50px;
+        color: white;
+        font-size: 30px;
+        border: 2px solid white;
+       }
+
+                        /*============= END ========= */
+                        /*============= END ========= */
+
+
+                        /*========= project ======== */
+                        /*========= project ======== */
+
+
+
+.project-headings{
+    padding: 110px 60px 0px 60px;
+}
+
+
+.project-headings h5{
+    font-size: 45px;
+    font-weight: 400;
+
+}
+.project-headings h5 span{
+ color: #2C704B;
+ font-family: "Merriweather", serif;
+}
+.project-headings p{
+    font-size: 18px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    width: 48%;
+    margin-top: 20px;
+    line-height: 1.5;
+
+}
+
+.project-box{
+margin: 60px 60px 0px 60px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    align-items: center;
+}
+
+
+.project1{
+    border-radius: 5px;
+    padding: 30px;
+    background-color: #FBFAF3;
+    width:385px ;
+    height: 220px;
+}
+
+.project1 h5{
+       width: 100%;
+    font-size: 35px;
+    font-weight: 400;
+font-family: "Merriweather", serif;
+}
+.project1 h5 span{
+    color: #2C704B;
+}
+.project1 p{
+     font-size: 18px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    line-height: 1.5;
+    margin-top: 25px;
+}     
+
+
+            /*============= END ============ */
+            /*============= END ============ */
+
+            /*============= container2 ========== */
+            /*============= container2 ========== */
+
+            .main-container2{
+                background: url('/images/5.png') ;
+                width: 1380px;
+                height: 415px;
+                background-repeat: round;
+                margin: 60px 60px 0px 60px;
+            }
+
+            .container2{
+                
+            }
+            .container2 h5{
+                padding: 92px 0px 0px 96px;
+                font-size: 36px;
+                font-weight: 400;
+                color: white;
+                width: 40%;
+                font-family: "Merriweather", serif;
+                /* margin: 92px 96px 0px 0px; */
+
+
+            }
+            .container2 p{
+                padding: 15px 0px 0px 96px;
+                font-size: 16px;
+                width: 40%;
+                color: white;
+                    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+            }
+            .container2 button{
+                margin: 15px 0px 0px 96px;
+                padding: 12px 25px;
+        font-size: 16px;
+          font-family: "Merriweather", serif;
+        color: #2C704B;
+        border-radius: 5px;
+        border: none;
+            }                  
+             
+
+                                /*=================== END ============= */
+                                /*=================== END ============= */
+
+
+                                /*============ Testimonal=========== */
+                                /*============ Testimonal=========== */
+
+
+
+.testimoial-boxs{
+    padding: 60px 60px 0px 60px;
+    display: flex;
+    gap: 20px;
+}
+                                
+
+.card1{
+    text-align: left;
+    padding: 30px 30px 30px 30px;
+    border: 2px solid #DBDBDB;
+    width: 400px;
+    height: 150px;
+}
+.card1 .card-images i{
+    color: #FFC107;
+    font-size: 20px;
+}
+.card1 p{
+    font-size: 18px;
+    line-height: 1.5;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-top: 15px;
+}
+.card1 h6{
+    font-size: 16px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-top: 46px;
+    font-weight: 400;
+}
+
+.arrows{
+    padding: 50px 60px 0px 60px;
+    display: flex;
+    justify-content: end;
+    gap: 8px;
+}
+.arrow-left{
+    border: 1px solid black;
+    border-radius: 50px;
+    padding: 10px;
+    font-size: 20px;
+}
+.arrowr-right{
+        border: 1px solid black;
+    border-radius: 50px;
+    padding: 10px;
+    font-size: 20px;
+}  
+
+
+
+                /*============== END ============= */
+                /*============== END ============= */
+
+                /*================ faqs section ============ */
+                /*================ faqs section ============ */
+
+
+.main-faqs{
+
+
+}
+
+/* ===== FAQ Container ===== */
+.faq {
+  margin: 60px auto;
+  display: flex;
+  gap: 30px;
+  padding: 60px 40px;
+  background-color: #FBFAF3;
+  max-width: 1100px;
+  border-radius: 8px;
+}
+
+/* ===== Main Heading ===== */
+.faq-main-heading h5 {
+  line-height: 1.5;
+  font-size: 46px;
+  font-weight: 400;
+  font-family: "Merriweather", serif;
+}
+
+.faq-main-heading h5 span {
+  color: #2C704B;
+}
+
+/* ===== FAQ Headings (Left Side) ===== */
+.faq-headings {
+  width: 50%;
+  text-align: left;
+}
+
+/* ===== Shared Heading Style ===== */
+.faq-headings h5 {
+  font-size: 26px;
+  margin: 15px 0;
+  font-weight: 400;
+  line-height: 1.5;
+  font-family: "Merriweather", serif;
+  border-top: 1px solid #DBDBDB;
+  padding: 15px 10px;
+  position: relative; /* For icon positioning */
+  cursor: pointer;
+}
+
+/* ===== Plus Icon (Default) ===== */
+.faq-headings h5::after {
+  content: "+";
+  font-size: 26px;
+  font-weight: 500;
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #000000;
+}
+
+/* ===== When Active (Minus Icon) ===== */
+.faq-headings h5.active::after {
+  content: "−";
+}
+
+/* ===== Heading 3 (Special Color + Answer Text) ===== */
+.heading3 h5 {
+  color: #934A22;
+}
+
+.heading3 p {
+  line-height: 1.5;
+  font-size: 18px;
+  margin-bottom: 15px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+/* ===== Horizontal Line Fix ===== */
+hr {
+  border: none;
+  border-top: 1px solid #DBDBDB;
+  margin: 10px 0;
+  width: 100%;
+}
+
+ 
+         /*================ END =============== */
+         /*================ END =============== */
+
+
+
+
+         /*================= woorking section ============= */
+         /*================= woorking section ============= */
+
+
+
+         .woorking-images{
+            margin: auto;
+            gap: 20px;
+            padding-top: 40px;
+            padding-left: 60px;
+            padding-right: 16px;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 2fr;
+         }       
+
+
+     
+
+
+
+                          /*================== END ============== */
+                          /*================== END ============== */
+
+
+
+
+
+                          /*================== Footer ============= */
+                          /*================== Footer ============= */
+
+
+
+
+
+.main-footer{
+    margin-top: 110px;
+     padding: 110px 60px 0px 60px;
+    display: flex;
+    justify-content: space-between;
+    box-shadow: 0 -2px 15px rgba(0,0,0,0.1);
+}
+
+
+
+
+.left-side{
+    width: 30%;
+
+}
+
+.left-side p{
+    font-size: 18px;
+    font-weight: 400;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-top: 26px;
+}
+.left-side button{
+       padding: 12px 25px;
+    font-size: 18px;
+    background-color: #2C704B;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    margin-top: 26px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+} 
+
+.left-side h6{
+    margin-bottom: 80px ;
+    margin-top: 40px ;
+    font-size: 16px;
+    color: #934A22;
+}
+
+
+
+
+
+
+.right-side{
+    gap: 103px;
+    display: flex;
+}
+
+.right-side h6{
+    font-size: 26px;
+    color: #2C704B;
+    font-family: "Merriweather", serif;
+    font-weight: 400;
+    margin-bottom: 20px;
+
+}
+
+.right-side li{
+    font-size: 18px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 400;
+    list-style: none;
+    margin-top: 20px;
+}
+
+.right-side  p{
+    font-size: 18px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 400;
+    margin-top: 22px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        /*============================ Responsive Desing ======================= */
+        /*============================ Responsive Desing ======================= */
+        /*============================ Responsive Desing ======================= */
+
+
+        /* ================== Responsive ================== */
+
+/* Tablet (max-width: 992px) */
+@media (max-width: 992px) {
+  .nav {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0; /* no space */
+  }
+
+  .links ul {
+    flex-direction: column;
+    gap: 0; /* no gap */
+    align-items: flex-start;
+    margin: 0;
+    padding: 0;
+  }
+
+  .links ul li {
+    margin: 0;
+    padding: 4px 0; /* sirf halka sa spacing */
+  }
+
+  .icon-btn {
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 0;
+    margin-top: 0;
+  }
+
+  .icons {
+    gap: 0;
+  }
+
+  .buttons .btn {
+    margin-top: 4px;
+    padding: 8px 14px;
+    font-size: 14px;
+  }
+}
+
+/* Mobile (max-width: 768px) */
+@media (max-width: 768px) {
+  .nav {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+  }
+
+  .links ul {
+    flex-direction: column;
+    gap: 0;
+    align-items: flex-start;
+  }
+
+  .links ul li {
+    padding: 4px 0;
+  }
+
+  .icon-btn {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    margin-top: 0;
+  }
+
+  .icons {
+    gap: 0;
+  }
+
+  .buttons .btn {
+    margin-top: 4px;
+    padding: 8px 12px;
+    font-size: 13px;
+  }
+}
+
+/* Small Phones (max-width: 576px) */
+@media (max-width: 576px) {
+  .top {
+    flex-direction: column;
+    align-items: flex-start;
+    height: auto;
+    padding: 4px;
+    gap: 0;
+  }
+
+  .top p, .top a {
+    font-size: 13px;
+    margin: 0;
+  }
+
+  .nav {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+  }
+
+  .links ul {
+    flex-direction: column;
+    width: 100%;
+    gap: 0;
+    margin: 0;
+  }
+
+  .links ul li {
+    padding: 4px 0;
+  }
+
+  .icon-btn {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+  }
+
+  .icons i {
+    font-size: 18px;
+  }
+
+  .buttons .btn {
+    margin-top: 4px;
+    padding: 8px 12px;
+    font-size: 12px;
+  }
+}
